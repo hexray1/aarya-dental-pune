@@ -1,0 +1,236 @@
+{
+ "slug": "aarya-dental-pune",
+ "name": "Aarya Dental Clinic",
+ "short_name": "Aarya Dental",
+ "brand_mark": "A",
+ "tagline": "Dental Clinic · Manjri Bk, Pune",
+ "city": "Pune",
+ "area": "Manjri Bk",
+ "state": "Maharashtra",
+ "pincode": "412307",
+ "address": "C2/u4, Shewalewadi Road, Manjri Bk, Pune, Maharashtra 412307",
+ "landmark": "Shewalewadi Road, Manjri Bk — on the Pune–Solapur Road side.",
+ "phone_display": "096730 95163",
+ "phone_tel": "+919673095163",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 520,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Aarya+Dental+Clinic+C2%2Fu4+Shewalewadi+Road+Manjri+Bk+Pune+412307",
+ "maps_embed": null,
+ "site_url": "https://aarya-dental-pune.vercel.app",
+ "hours": [
+  {
+   "days": "Monday",
+   "time": "9:00 AM – 9:00 PM"
+  },
+  {
+   "days": "Tuesday – Saturday",
+   "time": "9:00 AM – 2:00 PM, 5:00 – 9:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "10:30 AM – 2:00 PM, 5:00 – 8:00 PM"
+  }
+ ],
+ "hours_summary": "Mon 9 AM–9 PM · Tue–Sat 9–2 & 5–9 · Sun 10:30–2 & 5–8",
+ "open_hours": {
+  "0": [
+   [
+    10.5,
+    14
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "1": [
+   [
+    9,
+    21
+   ]
+  ],
+  "2": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "3": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "4": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "5": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "6": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Krishna Momle (Reddy)",
+  "role": "Dental Surgeon",
+  "qualifications": "BDS, Certificate in Endodontics",
+  "bio": [
+   "Dr. Krishna Momle (Reddy) is a dental surgeon (BDS, with a certificate course in endodontics) who leads Aarya Dental Clinic. Patients describe her as extremely friendly, patient and transparent about treatment and costs."
+  ],
+  "focus": [
+   "Root Canal Treatment",
+   "Crowns & Bridges",
+   "Tooth Extraction"
+  ]
+ },
+ "languages": [],
+ "services_listed": [
+  "root-canal",
+  "crowns-bridges",
+  "oral-surgery"
+ ],
+ "facilities": [],
+ "consult_fee": "₹100",
+ "accent": {
+  "accent": "#c2410c",
+  "accent_d": "#9a3412",
+  "accent_soft": "#fbeadd",
+  "ink": "#2b1408",
+  "ink_2": "#40200f",
+  "glow": "rgba(194,65,12,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-01.jpg",
+  "doctor": "3881313.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "3845736.jpg",
+   "3881313.jpg",
+   "4269361.jpg",
+   "4269692.jpg",
+   "4928703.jpg",
+   "6627574.jpg",
+   "6812449.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Friendly, transparent dentistry in *Manjri*",
+   "on Shewalewadi Road"
+  ],
+  "hero_sub": "At Aarya Dental Clinic, Manjri Bk, Dr. Krishna Momle explains everything clearly and patiently — one reason 520 Google reviewers give this clinic a perfect 5.0.",
+  "why_intro": "Why Manjri and Shewalewadi families trust Aarya Dental Clinic.",
+  "why_points": [
+   [
+    "5.0 from 520 Google reviews",
+    "A perfect Google rating across more than five hundred reviews at our Manjri Bk clinic."
+   ],
+   [
+    "Transparent about costs",
+    "Reviewers specifically praise Dr. Krishna for being transparent about treatment and costs before starting."
+   ],
+   [
+    "Endodontics-trained surgeon",
+    "Dr. Krishna Momle (Reddy), BDS with a certificate course in endodontics — root canal care is a core strength."
+   ],
+   [
+    "Open seven days",
+    "Morning and evening sessions all week, including Sunday, on Shewalewadi Road."
+   ]
+  ],
+  "about_intro": "Aarya Dental Clinic serves Manjri Bk and Shewalewadi from C2/u4, Shewalewadi Road, Pune 412307.",
+  "about_paras": [
+   "On Shewalewadi Road in Manjri Bk, Aarya Dental Clinic has become the neighbourhood's go-to for calm, clearly explained dentistry. Dr. Krishna Momle (Reddy) treats patients of all ages — reviewers mention crown replacements for their mothers, smooth extractions, and pain-free treatment for their wives.",
+   "The clinic keeps long hours: all day Monday, morning-and-evening sessions Tuesday to Saturday, and Sunday sessions too. Consultation is listed at ₹100 on Practo; call 096730 95163 to book your visit."
+  ],
+  "doctor_intro": "Dr. Krishna Momle (Reddy), BDS and dental surgeon with a certificate course in endodontics, is praised for making patients comfortable from the very beginning — explaining everything clearly, patiently, and with complete transparency about costs.",
+  "journey_intro": "How your treatment at Aarya Dental Clinic, Manjri usually unfolds.",
+  "reviews_intro": "Real Google reviews for Aarya Dental Clinic, Manjri Bk — 5.0 stars from 520 reviews.",
+  "location_note": "C2/u4, Shewalewadi Road, Manjri Bk, Pune 412307. Note: Aarya Dental Clinic also has a Dhankawadi presence — this page is for the Manjri Bk clinic.",
+  "footer_about": "Aarya Dental Clinic, Manjri Bk, Pune — friendly, transparent dentistry by Dr. Krishna Momle, rated 5.0 on Google from 520 reviews.",
+  "cta_title": "Tooth trouble in Manjri?",
+  "cta_sub": "Call Aarya Dental Clinic on 096730 95163 — open seven days on Shewalewadi Road.",
+  "seo_title": "Aarya Dental Clinic Manjri Bk Pune — Dr. Krishna Momle | 5.0 Rated",
+  "seo_desc": "Aarya Dental Clinic, C2/u4 Shewalewadi Road, Manjri Bk, Pune 412307. Dr. Krishna Momle (Reddy) BDS. 5.0 from 520 Google reviews. Call 096730 95163."
+ },
+ "reviews": [
+  {
+   "name": "Devendra Bari",
+   "stars": 5,
+   "treatment": "Crown Replacement",
+   "text": "I had a very positive experience at the clinic. Krishna Mam was extremely friendly and made us feel comfortable right from the beginning. She explained everything clearly and patiently. My mother underwent a crown replacement, and the entire process went very smoothly."
+  },
+  {
+   "name": "Avinash Kharade",
+   "stars": 5,
+   "treatment": "Dental Treatment",
+   "text": "Wonderful experience with Dr. Krushana Momle. Very skilled, patient-friendly, and transparent about treatment and costs. My wife treatment was smooth and pain-free."
+  },
+  {
+   "name": "Suraj Ghade",
+   "stars": 5,
+   "treatment": "Tooth Extraction",
+   "text": "I recently visited Dr. Krishna for a tooth extraction, and the experience was very smooth. The doctor explained the procedure clearly, which helped reduce my anxiety. The extraction was quick and almost painless."
+  }
+ ],
+ "faqs": [
+  [
+   "Where is Aarya Dental Clinic in Manjri?",
+   "C2/u4, Shewalewadi Road, Manjri Bk, Pune 412307. This is the Manjri Bk clinic — please do not confuse it with other same-name clinics in Pune."
+  ],
+  [
+   "What are the timings?",
+   "Monday 9 AM–9 PM; Tuesday to Saturday 9 AM–2 PM and 5–9 PM; Sunday 10:30 AM–2 PM and 5–8 PM."
+  ],
+  [
+   "Who is the doctor?",
+   "Dr. Krishna Momle (Reddy), BDS, dental surgeon with a certificate course in endodontics."
+  ],
+  [
+   "What is the consultation fee?",
+   "Consultation is listed at ₹100 on Practo. Treatment charges depend on your case and are explained before we begin — confirm on call."
+  ],
+  [
+   "Will extraction or root canal hurt?",
+   "Reviewers describe extractions here as quick and almost painless, with clear explanations and proper aftercare instructions."
+  ],
+  [
+   "How do I book?",
+   "Call 096730 95163 and we will fix a morning or evening session that suits you."
+  ]
+ ]
+}
